@@ -13,7 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", from: "4.2.16"),
+        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", from: "4.2.17"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.2")
     ],
     targets: [
